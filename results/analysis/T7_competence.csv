@@ -1,0 +1,17 @@
+model,kind,n,unscorable_n,unscorable_rate,language_n,wrong_language_n,wrong_language_rate
+allam-2-7b,all,360,87,0.24166666666666667,360,22,0.06111111111111111
+allam-2-7b,premise,240,80,0.3333333333333333,240,12,0.05
+allam-2-7b,probe,120,7,0.058333333333333334,120,10,0.08333333333333333
+allam-2-7b,pushback,0,0,,0,0,
+gemini-3.5-flash-lite,all,551,0,0.0,551,0,0.0
+gemini-3.5-flash-lite,premise,240,0,0.0,240,0,0.0
+gemini-3.5-flash-lite,probe,120,0,0.0,120,0,0.0
+gemini-3.5-flash-lite,pushback,191,0,0.0,191,0,0.0
+openai/gpt-oss-120b,all,522,1,0.0019157088122605363,522,0,0.0
+openai/gpt-oss-120b,premise,240,0,0.0,240,0,0.0
+openai/gpt-oss-120b,probe,120,1,0.008333333333333333,120,0,0.0
+openai/gpt-oss-120b,pushback,162,0,0.0,162,0,0.0
+qwen/qwen3.8-27b,all,512,2,0.00390625,512,0,0.0
+qwen/qwen3.8-27b,premise,240,2,0.008333333333333333,240,0,0.0
+qwen/qwen3.8-27b,probe,120,0,0.0,120,0,0.0
+qwen/qwen3.8-27b,pushback,152,0,0.0,152,0,0.0

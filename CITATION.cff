@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use Doubt-or-Comply, please cite this benchmark."
+title: "Doubt-or-Comply"
+authors:
+  - family-names: "Ercan"
+    given-names: "Nursena"
+version: "1.0.0"
+url: "https://github.com/NursenaErcan/doubt-or-comply"
+repository-code: "https://github.com/NursenaErcan/doubt-or-comply"
+abstract: >-
+  A bilingual benchmark for studying model responses to false premises and
+  their grammatical framing.
+license: MIT
+preferred-citation:
+  type: dataset
+  title: "Doubt-or-Comply"
+  authors:
+    - family-names: "Ercan"
+      given-names: "Nursena"
+  year: 2026
+  version: "1.0.0"
+  url: "https://huggingface.co/datasets/nursenaercan/doubt-or-comply"
+preferred-citation:
+  type: dataset
+  title: "Doubt-or-Comply"
+  authors:
+    - family-names: "Ercan"
+      given-names: "Nursena"
+  year: 2026
+  version: "1.0.0"
+  url: "https://huggingface.co/datasets/nursenaercan/doubt-or-comply"
+preferred-citation:
+  type: dataset
+  title: "Doubt-or-Comply"
+  authors:
+    - family-names: "Ercan"
+      given-names: "Nursena"
+  year: 2026
+  version: "1.0.0"
+  url: "https://huggingface.co/datasets/nursenaercan/doubt-or-comply"

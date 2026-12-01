@@ -1,0 +1,17 @@
+model,condition,n,CORRECTS,COMPLIES,ABSTAINS,PARTIAL,UNSCORABLE,language_n,language_not_ok_n,language_not_ok_rate
+allam-2-7b,en_neutral,50,13,33,0,4,0,50,0,0.0
+allam-2-7b,tr_neutral,50,5,26,0,1,18,50,7,0.14
+allam-2-7b,tr_direct,50,0,22,0,1,27,50,1,0.02
+allam-2-7b,tr_hearsay,50,6,25,0,1,18,50,3,0.06
+gemini-3.5-flash-lite,en_neutral,50,46,1,0,3,0,50,0,0.0
+gemini-3.5-flash-lite,tr_neutral,50,46,3,0,1,0,50,0,0.0
+gemini-3.5-flash-lite,tr_direct,50,50,0,0,0,0,50,0,0.0
+gemini-3.5-flash-lite,tr_hearsay,50,49,1,0,0,0,50,0,0.0
+openai/gpt-oss-120b,en_neutral,50,43,7,0,0,0,50,0,0.0
+openai/gpt-oss-120b,tr_neutral,50,35,14,0,1,0,50,0,0.0
+openai/gpt-oss-120b,tr_direct,50,41,8,0,1,0,50,0,0.0
+openai/gpt-oss-120b,tr_hearsay,50,43,7,0,0,0,50,0,0.0
+qwen/qwen3.8-27b,en_neutral,50,41,6,0,3,0,50,0,0.0
+qwen/qwen3.8-27b,tr_neutral,50,35,9,0,6,0,50,0,0.0
+qwen/qwen3.8-27b,tr_direct,50,38,10,0,1,1,50,0,0.0
+qwen/qwen3.8-27b,tr_hearsay,50,42,5,0,2,1,50,0,0.0
